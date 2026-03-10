@@ -11,7 +11,7 @@ Use that folder as the publication entrypoint for ClawHub. The repository root r
 - the Main -> Deep Research orchestration contract;
 - the validation and finalization pipeline.
 
-ClawHub publishes skills under platform-wide `MIT-0` terms. The repository source itself keeps its own root license.
+ClawHub publishes skills under platform-wide `MIT-0` terms. This repository is aligned to the same license to avoid packaging ambiguity between the source repository and the published skill.
 
 ## What This Project Includes
 - A research-focused `workspace-researcher` prompt pack for OpenClaw.
@@ -69,4 +69,4 @@ See `docs/known-limits.md`.
 See `docs/compatibility.md`.
 
 ## License
-MIT
+MIT-0
