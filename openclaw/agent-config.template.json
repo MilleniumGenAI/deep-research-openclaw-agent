@@ -1,0 +1,32 @@
+{
+  "id": "deep-researcher",
+  "default": false,
+  "workspace": "${OPENCLAW_BASE}/workspace-researcher",
+  "model": {
+    "primary": "openai-codex/gpt-5.4",
+    "fallbacks": [
+      "zai/glm-4.7"
+    ]
+  },
+  "sandbox": {
+    "mode": "off"
+  },
+  "tools": {
+    "profile": "full",
+    "deny": [
+      "sessions_spawn",
+      "canvas",
+      "message",
+      "gateway",
+      "cron",
+      "nodes",
+      "agents_list",
+      "session_status",
+      "sessions_list",
+      "browser",
+      "sessions_send",
+      "subagents",
+      "tts"
+    ]
+  }
+}
